@@ -1,0 +1,422 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\arath\\roadcross\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|c:\\users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\camerafollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|c:\\users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\playerjoystickmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\playerjoystickmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\trainingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\trainingtrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\instructionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\instructionmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\npcwalker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\npcwalker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\exittologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\exittologin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\button3deffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\button3deffect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\buttonhover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\buttonhover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\menufadein.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\menufadein.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\fadein.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\fadein.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\codes\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\codes\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\projctScenes\\CODES\\LoginManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\projctScenes\\CODES\\LoginManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\carmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\carmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\cardetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\cardetector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|C:\\Users\\arath\\roadcross\\assets\\simplepoly city - low poly assets\\demo\\code\\playerinstruction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{735869C8-0BDD-AF1B-1A72-BEB9FF9D21E2}|Assembly-CSharp.csproj|solutionrelative:assets\\simplepoly city - low poly assets\\demo\\code\\playerinstruction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CameraFollow.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CameraFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CameraFollow.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CameraFollow.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CameraFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T20:04:40.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerJoystickMovement.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerJoystickMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerJoystickMovement.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerJoystickMovement.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerJoystickMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T20:01:33.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainingTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TrainingTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TrainingTrigger.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TrainingTrigger.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TrainingTrigger.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:22:44.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InstructionManager.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\InstructionManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\InstructionManager.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\InstructionManager.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\InstructionManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:15:08.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NPCwalker.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\NPCwalker.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\NPCwalker.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\NPCwalker.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\NPCwalker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T17:21:59.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MenuFadeIn.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuFadeIn.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuFadeIn.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuFadeIn.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuFadeIn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:06:10.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FadeIn.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\FadeIn.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\FadeIn.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\FadeIn.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\FadeIn.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:48:30.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuManager.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\MenuManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:04:41.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\LoginManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\LoginManager.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\LoginManager.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\LoginManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T05:53:11.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\projctScenes\\CODES\\LoginManager.cs",
+              "RelativeDocumentMoniker": "Assets\\projctScenes\\CODES\\LoginManager.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\projctScenes\\CODES\\LoginManager.cs",
+              "RelativeToolTip": "Assets\\projctScenes\\CODES\\LoginManager.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T05:52:05.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TestCollision.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\TestCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:51:35.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarMovement.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarMovement.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarMovement.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwEMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T16:17:18.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerCollision.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerCollision.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerCollision.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:16:08.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ButtonHover.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ButtonHover.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ButtonHover.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ButtonHover.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ButtonHover.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:07:52.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Button3DEffect.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\Button3DEffect.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\Button3DEffect.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\Button3DEffect.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\Button3DEffect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:24:01.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ExitToLogin.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ExitToLogin.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ExitToLogin.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ExitToLogin.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CODES\\ExitToLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T07:37:07.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CarDetector.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarDetector.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarDetector.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarDetector.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\CarDetector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T14:03:13.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PlayerInstruction.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerInstruction.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerInstruction.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerInstruction.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\code\\PlayerInstruction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T13:59:29.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePoly City - Low Poly Assets_Demo Scene\\CarMovement.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T10:24:44.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Lit.shader",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@66e99ffa09c7\\Shaders\\Lit.shader",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-12-28T09:00:20.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrafficLightController.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\TrafficLightController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:53:29.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CarMovement.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\CarMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:51:00.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:42:10.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SimplePlayerMove.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs",
+              "RelativeDocumentMoniker": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs",
+              "RelativeToolTip": "Assets\\SimplePoly City - Low Poly Assets\\Demo\\SimplePlayerMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:25:59.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApiAccessibleState.cs",
+              "DocumentMoniker": "C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "ToolTip": "C:\\Users\\arath\\roadcross\\Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ai.toolkit@48a271771d1a\\Modules\\Accounts\\Services\\States\\ApiAccessibleState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T22:14:52.763Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
